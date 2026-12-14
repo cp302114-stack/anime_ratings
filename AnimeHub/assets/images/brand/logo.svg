@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" role="img" aria-label="AniVerse logo">
+  <defs>
+    <linearGradient id="av-g" x1="8" y1="6" x2="40" y2="42" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A78BFA"/>
+      <stop offset="0.55" stop-color="#7C5CFF"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="12" fill="#050507"/>
+  <rect x="0.75" y="0.75" width="46.5" height="46.5" rx="11.25" stroke="url(#av-g)" stroke-opacity="0.35" stroke-width="1.5"/>
+  <path d="M15 34.5 24 12l9 22.5" stroke="url(#av-g)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M19.2 27h9.6" stroke="url(#av-g)" stroke-width="3.2" stroke-linecap="round"/>
+  <circle cx="33.5" cy="14.5" r="2.6" fill="#22D3EE"/>
+  <ellipse cx="24" cy="24" rx="18.5" ry="7.2" transform="rotate(-28 24 24)" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="1.1"/>
+</svg>

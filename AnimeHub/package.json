@@ -1,0 +1,9 @@
+{
+  "name": "aniverse",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AniVerse — immersive anime discovery platform",
+  "scripts": {
+    "start": "node serve.js"
+  }
+}

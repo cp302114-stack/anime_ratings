@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Watch Order — AniVerse</title>
+  <meta name="description" content="Release, chronological and fan-recommended watch orders for Attack on Titan, Naruto, Fate, Monogatari, Railgun & Index, Garden of Sinners, Evangelion, Demon Slayer and Jujutsu Kaisen — built from real AniList relation data.">
+  <meta name="theme-color" content="#000000">
+  <script>if(location.protocol==="file:"){document.addEventListener("DOMContentLoaded",function(){document.body.innerHTML='<div style="min-height:100vh;display:grid;place-items:center;padding:32px;background:#050507;color:#e9e9f0;font:16px/1.65 system-ui,Segoe UI,sans-serif;text-align:center"><div style="max-width:600px"><p style="font:600 11px/1 ui-monospace,monospace;letter-spacing:.22em;color:#9d7bff;text-transform:uppercase">AniVerse</p><h1 style="font-size:clamp(24px,4vw,32px);line-height:1.15;letter-spacing:-.03em;margin:18px 0 12px">This page needs a local server</h1><p style="color:#a7a7b6;margin:0 0 10px">Chrome blocks JavaScript modules on <code style="font-family:ui-monospace,monospace;color:#cfcfda">file://</code> pages, so the app cannot start from a double-clicked HTML file.</p><p style="color:#a7a7b6;margin:0">Double-click <strong style="color:#e9e9f0">start.bat</strong> in the project folder (Windows), or run <code style="font-family:ui-monospace,monospace;color:#cfcfda">node serve.js</code> and open <a href="http://localhost:8123/" style="color:#9d7bff">http://localhost:8123</a>.</p></div></div>';});}</script>
+  <link rel="icon" type="image/svg+xml" href="assets/images/brand/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://s4.anilist.co" crossorigin>
+  <link rel="preconnect" href="https://api.anilist.co" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/global.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body data-page="watch-order">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+
+  <main id="main">
+    <div class="page">
+      <header class="page-hero">
+        <div class="container">
+          <span class="eyebrow page-hero__eyebrow">Watch order</span>
+          <h1 class="page-hero__title">The right order,<br><span class="accent">clearly explained.</span></h1>
+          <p class="page-hero__lede">
+            Nine franchises whose timelines actually need a guide. Every sequence is built from AniList's relation graph and the shows' real release history — no invented entries, no guesswork.
+          </p>
+
+          <div class="order-key" aria-label="How to read the three order types">
+            <div class="order-key__item">
+              <span class="order-key__label">Release order</span>
+              <p class="order-key__text">The order the anime actually aired or premiered — useful for historical context.</p>
+            </div>
+            <div class="order-key__item">
+              <span class="order-key__label">Chronological</span>
+              <p class="order-key__text">The in-universe timeline. Sometimes this scrambles the intended reveals.</p>
+            </div>
+            <div class="order-key__item">
+              <span class="order-key__label">Recommended</span>
+              <p class="order-key__text">Fan guidance for a first watch. Not an official cut — optional entries are marked.</p>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <section class="section" aria-labelledby="franchise-title">
+        <div class="container">
+          <div class="section-head reveal">
+            <div class="section-head__titles">
+              <span class="eyebrow">Pick a franchise</span>
+              <h2 id="franchise-title">Nine ways in.</h2>
+            </div>
+          </div>
+
+          <div class="franchise-grid" id="franchise-grid" aria-live="polite">
+            <div class="franchise-card" aria-hidden="true">
+              <div class="skeleton" style="position:absolute;inset:0;border-radius:0"></div>
+              <div class="franchise-card__content">
+                <div class="skeleton skeleton--line" style="width:45%;height:10px;margin-bottom:14px"></div>
+                <div class="skeleton skeleton--line" style="width:72%;height:24px"></div>
+              </div>
+            </div>
+            <div class="franchise-card" aria-hidden="true">
+              <div class="skeleton" style="position:absolute;inset:0;border-radius:0"></div>
+              <div class="franchise-card__content">
+                <div class="skeleton skeleton--line" style="width:45%;height:10px;margin-bottom:14px"></div>
+                <div class="skeleton skeleton--line" style="width:72%;height:24px"></div>
+              </div>
+            </div>
+            <div class="franchise-card" aria-hidden="true">
+              <div class="skeleton" style="position:absolute;inset:0;border-radius:0"></div>
+              <div class="franchise-card__content">
+                <div class="skeleton skeleton--line" style="width:45%;height:10px;margin-bottom:14px"></div>
+                <div class="skeleton skeleton--line" style="width:72%;height:24px"></div>
+              </div>
+            </div>
+          </div>
+
+          <p class="order-source">
+            Sequences are cross-checked against each title's AniList relations and premiere dates. Optional entries are marked in every timeline. Streaming availability is never assumed — check each title's own page.
+          </p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script type="module" src="assets/js/watchOrder.js"></script>
+</body>
+</html>
